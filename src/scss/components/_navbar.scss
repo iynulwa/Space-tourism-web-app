@@ -1,0 +1,50 @@
+.nav-container {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 1.5rem clamp(1.5rem, 5vw, 3.5rem);
+}
+
+.nav-btn {
+    display: none;
+    width: 2rem;
+    height: 2rem;
+}
+
+@media (max-width: 35em) {
+    .nav-btn {
+        display: block;
+        position: absolute;
+        z-index: 2000;
+        inset-inline-end: 1rem;
+        inset-block-start: 2rem;
+        background: transparent;
+        background-image: url(/assets/shared/icon-hamburger.svg);
+        background-size: cover;
+    }
+
+    .nav-btn.change-bg {
+        background-image: url(/assets/shared/icon-close.svg);
+        background-size: cover;
+    }
+}
+
+@media (min-width: 60em) {
+    .nav-container::after {
+        content: '';
+        display: block;
+        position: relative;
+        height: 1px;
+        width: 100%;
+        margin-inline: 1.5rem -2.5rem;
+        background: hsl( var(--clr-white) );
+        order: 1;
+        z-index: 10;
+    }
+
+    nav {
+        order: 2;
+    }
+}

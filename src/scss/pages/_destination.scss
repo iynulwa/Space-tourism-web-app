@@ -1,0 +1,109 @@
+.destination-container{
+    height: 100vh;
+    display: grid;
+    row-gap: 1rem;
+    grid-template-rows: min-content 1fr;
+    background-image: url(/assets/destination/background-destination-mobile.jpg);
+    background-size: cover;
+    background-position: bottom center;
+}
+
+button {
+    background: transparent;
+    color: hsl( var(--clr-white) );
+}
+
+.line {
+    height: 1px;
+    width: 100%;
+    background: hsl( var(--clr-white) / .5);
+    margin: .75rem 0;
+}
+
+h3 {
+    font-weight: 400;
+}
+
+.grid-container--destination {
+    grid-template-areas:
+        'title'
+        'image'
+        'tabs'
+        'content';
+}
+
+.grid-container--destination picture > img {
+    grid-area: image;
+    max-width: 60%;
+    height: auto;
+    margin: auto;
+}
+
+.grid-container--destination > .tab-list {
+    grid-area: tabs;
+}
+
+.grid-container--destination > .destination-info {
+    grid-area: content;
+}
+
+.destination-meta {
+    flex-direction: column;
+}
+
+.destination-meta p {
+    font-size: 1.25rem;
+}
+
+@media (min-width: 35em) {
+    .destination-container{
+        background-image: url(/assets/destination/background-destination-tablet.jpg);
+        background-size: cover;
+        background-position: bottom center;
+    }
+
+    .numbered-title {
+        justify-self: start;
+        margin: 0;
+    }
+
+    .destination-meta {
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+}
+
+@media (min-width: 60em) {
+    .destination-container {
+        background-image: url(/assets/destination/background-destination-desktop.jpg);
+        background-size: cover;
+        background-position: bottom center;
+    }
+
+    .grid-container--destination {
+        justify-items: start;
+        align-content: start;
+        grid-template-areas: 
+            '. title title .'
+            '. image tabs .'
+            '. image content .';
+    }
+
+    .grid-container--destination > .tab-list {
+        justify-self: stretch;
+        align-self: stretch;   
+    }
+
+    .grid-container--destination picture {
+        grid-area: image;
+        justify-self: center;
+        align-self: center;
+        width: 100%;
+    }
+
+    .destination-meta {
+        justify-content: start;
+        --gap: 6rem;
+    };
+
+}

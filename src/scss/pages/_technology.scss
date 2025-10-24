@@ -1,0 +1,96 @@
+.technology-container{
+    height: 100vh;
+    display: grid;
+    row-gap: 1rem;
+    grid-template-rows: min-content 1fr;
+    background-image: url(/assets/technology/background-technology-mobile.jpg);
+    background-size: cover;
+    background-position: bottom center;
+}
+
+.tech-details h2 {
+    color: hsl( var(--clr-white) / .5);
+}
+
+.tech-details > * {
+    margin-bottom: .65rem;
+}
+
+.grid-container--technology {
+    grid-template-areas:
+        'title'
+        'image'
+        'tabs'
+        'content';
+}
+
+.grid-container--technology picture > img {
+    grid-area: image;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+.grid-container--technology > .numbers-indicators {
+    grid-area: tabs;
+}
+
+.grid-container--technology > .tech-details {
+    grid-area: content;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 35em) {
+    .technology-container{
+        background-image: url(/assets/technology/background-technology-tablet.jpg);
+        background-size: cover;
+        background-position: bottom center;
+    }
+}
+
+@media (min-width: 60em) {
+    .technology-container {
+        background-image: url(/assets/technology/background-technology-desktop.jpg);
+        background-size: cover;
+        background-position: bottom center;
+    }
+
+    .grid-container--technology > h1 {
+        padding-inline-start: 0;
+    }
+
+    .grid-container--technology {
+        grid-template-areas:
+            '. title image image'
+            '. info image image'
+            '. info image image';
+    }
+
+    .grid-container--technology .info {
+        grid-area: info;
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .grid-container--technology .numbers-indicators {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .grid-container--technology picture {
+        grid-area: image;
+        justify-self: center;
+        align-self: center;
+    }
+
+    .grid-container--technology picture > img {
+        max-width: 80%;
+    }
+}
