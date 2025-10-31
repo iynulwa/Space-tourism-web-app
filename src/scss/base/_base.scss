@@ -372,3 +372,12 @@ textarea:not([rows]) {
   background-color: hsl( var(--clr-white));
   color: hsl( var(--clr-dark) );
 }
+
+// tab controls
+.content {
+    display: none;
+}
+
+.active-content {
+    display: block
+}

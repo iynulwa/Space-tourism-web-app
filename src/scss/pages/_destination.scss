@@ -55,6 +55,20 @@ h3 {
     font-size: 1.25rem;
 }
 
+// .spin, .spin > img {
+//     transform: rotate(45deg);
+// }
+
+// @keyframes rotate {
+//     0% {
+//         transform: rotate(180deg);
+//     }
+
+//     100% {
+//         transform: rotate(360deg);
+//     }
+// }
+
 @media (min-width: 35em) {
     .destination-container{
         background-image: url(/assets/destination/background-destination-tablet.jpg);
