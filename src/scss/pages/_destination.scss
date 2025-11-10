@@ -34,9 +34,10 @@ h3 {
 
 .grid-container--destination picture > img {
     grid-area: image;
-    max-width: 60%;
+    max-width: 57%;
     height: auto;
     margin: auto;
+    animation: rotate 4s linear infinite;
 }
 
 .grid-container--destination > .tab-list {
@@ -55,19 +56,15 @@ h3 {
     font-size: 1.25rem;
 }
 
-// .spin, .spin > img {
-//     transform: rotate(45deg);
-// }
+@keyframes rotate {
+    0% {
+        transform: rotate(360deg);
+    }
 
-// @keyframes rotate {
-//     0% {
-//         transform: rotate(180deg);
-//     }
-
-//     100% {
-//         transform: rotate(360deg);
-//     }
-// }
+    100% {
+        transform: rotate(0deg);
+    }
+}
 
 @media (min-width: 35em) {
     .destination-container{
@@ -110,8 +107,8 @@ h3 {
 
     .grid-container--destination picture {
         grid-area: image;
-        justify-self: center;
-        align-self: center;
+        justify-self: start;
+        align-self: start;
         width: 100%;
     }
 
